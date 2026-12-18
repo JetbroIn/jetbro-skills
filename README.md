@@ -1,13 +1,13 @@
 # 🛠️ Jetbro Skills
 
-**v1.7.0**
+**v1.8.0**
 
 > Your GitHub board, but with a crew.
 
 A Claude Code plugin for the way we actually build **phlo** projects: issues on a board,
-work in a fork, ship to `main`. Eight skills that between them fill the board, keep it tidy,
-prove the bugs, do the work, QA it, catch the docs up, tell you how the week went, and turn the session you
-just had into improvements. The repo is both the plugin *and* its own marketplace, and it's
+work in a fork, ship to `main`. Nine skills that between them fill the board, keep it tidy,
+prove the bugs, do the work, QA it, catch the docs up, tell you how the week went, turn the session you
+just had into improvements, and keep our own documents on brand. The repo is both the plugin *and* its own marketplace, and it's
 going to keep growing.
 
 ## Meet the crew
@@ -22,6 +22,7 @@ going to keep growing.
 | 📝 | **`/work-prd-update-board`** | Drains the **PRD Update** column. For each issue QA has signed off, it reads the shipped code and the merged PR, rewrites the stale bits of your PRD to match what actually got built, ships a docs-only PR, merges it, and moves the card to **Done**. Only runs on projects whose `CLAUDE.md` says they keep a PRD. | The one who reads the docs nobody else reads. |
 | 🔥 | **`/vibe-check`** | Reads the week (commits, PR titles, open issues) and gives you a fast, funny read on the mood. Roasts the *work*, never the people, then celebrates what shipped. Because we're not robots. | The comedian. Runs on Fridays. |
 | 🪞 | **`/hansei`** | Reflects on the session you just had and turns it into **concrete self-improvements for this workspace**: a note in CLAUDE.md, a memory, an env key, a script, or a backlog issue. Every suggestion has to cite the moment that caused it, so you get countermeasures, not platitudes. You accept, backlog, or drop each one. | The one who won't let a session end with "that went fine." |
+| 🎨 | **`/jetbro-brand`** | Puts the Jetbro look (colors, fonts, logo, accent line, print layout) on documents and artifacts that **represent Jetbro**: proposals, scope PDFs, reports, decks. Loads by itself when you make one. Never touches a client's product or anything under the client's name. | The one with opinions about orange. |
 
 ## The pipe
 
@@ -223,7 +224,8 @@ claude plugin test /path/to/jetbro-skills/mods/board-counts
 
 ## License
 
-MIT. Take it, fork it, make it yours.
+MIT. Take it, fork it, make it yours. The exception is the Jetbro name and logo (including
+`skills/jetbro-brand/assets/logo.svg`), which are not covered by the MIT license.
 
 ---
 
